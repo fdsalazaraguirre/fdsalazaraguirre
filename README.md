@@ -26,8 +26,11 @@ Currently working at **[Colibri Group](https://www.colibrigroup.com/)**.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fdsalazaraguirre&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fdsalazaraguirre&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fdsalazaraguirre&theme=github_dark" alt="Profile Details" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fdsalazaraguirre&theme=github_dark" alt="Stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fdsalazaraguirre&theme=github_dark" alt="Top Languages" height="165" />
 </p>
 
 ---
