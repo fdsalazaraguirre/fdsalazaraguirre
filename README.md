@@ -23,18 +23,6 @@ Currently working at **[Colibri Group](https://www.colibrigroup.com/)**.
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fdsalazaraguirre&theme=github_dark" alt="Profile Details" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fdsalazaraguirre&theme=github_dark" alt="Stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fdsalazaraguirre&theme=github_dark" alt="Top Languages" height="165" />
-</p>
-
----
-
 ### 🎮 Gamer too...
 
 <a href="https://steamcommunity.com/id/SunTzuKillOrDie/">
