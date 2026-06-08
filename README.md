@@ -1,22 +1,39 @@
-👋&nbsp;&nbsp;Hola!
+## 👋 Hola! I'm Francisco Salazar
 
-I'm **Francisco Salazar**, a Full Stack Developer who lives in Fredericton New Brunswick, Canada.
+**Full Stack Developer** based in Fredericton, New Brunswick, Canada 🍁
 
-Always Playing, Testing, Building and Learning new technologies. The stack to use needs to be the right tool for the job and not the hammer you know.
+Always playing, testing, building, and learning new technologies. The right stack for the job — not just the hammer you know.
 
-Currently, I work at **[Colibri Group](https://www.colibrigroup.com/)**. 
-<p align="left">
-⚒&nbsp;&nbsp;&nbsp;My Development Toolbelt
-<br><img alt="JavaScript" title="JavaScript" src="https://user-images.githubusercontent.com/1680157/87443764-4af82c80-c5cc-11ea-82c2-c368ee12cf6d.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="CSS" title="CSS" src="https://user-images.githubusercontent.com/1680157/87443759-4a5f9600-c5cc-11ea-8ae0-715433c1f781.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="HTML" title="HTML" src="https://user-images.githubusercontent.com/1680157/87443762-4af82c80-c5cc-11ea-85cf-57be0e83c169.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="TypeScript" title="TypeScript" src="https://user-images.githubusercontent.com/1680157/87443766-4af82c80-c5cc-11ea-8a13-a651f150fa99.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt=" title=" title="Node.js" src="https://user-images.githubusercontent.com/1680157/87443758-4a5f9600-c5cc-11ea-8f63-92e126a1145b.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="jQuery" title="jQuery" src="https://raw.githubusercontent.com/brainstormslab/MyBlog/master/public/jquery.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="Angular" title="Angular" src="https://raw.githubusercontent.com/brainstormslab/MyBlog/master/public/angular.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="React" title="React" src="https://raw.githubusercontent.com/brainstormslab/MyBlog/master/public/react.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="VS Code" title="VS Code" src="https://user-images.githubusercontent.com/1680157/87443751-492e6900-c5cc-11ea-9854-f82d4d921133.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="Git" title="Git" src="https://user-images.githubusercontent.com/1680157/87443755-49c6ff80-c5cc-11ea-954a-579f7c72873a.png" height="24">&nbsp;&nbsp;&nbsp;&nbsp;<img alt="Google Chrome" title="Google Chrome" src="https://user-images.githubusercontent.com/1680157/87443745-47fd3c00-c5cc-11ea-878f-44f34572775e.png" height="24">........................................<br>
+Currently working at **[Colibri Group](https://www.colibrigroup.com/)**.
+
+---
+
+### ⚒ My Development Toolbelt
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fdsalazaraguirre&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fdsalazaraguirre&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="165" />
 </p>
-<p align="right">
-For Personal Projects
-- 💬 Ask me ...
-</p>
-📶 Stats:
 
+---
 
-<p align="right">
-  <a href="https://steamcommunity.com/id/SunTzuKillOrDie/"><img src="https://img.shields.io/badge/Steam-%23000000.svg?&style=for-the-badge&logo=steam&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;
-  <h5 align="right">🎮 yeap a gamer too...</h5>
-</p>
+### 🎮 Gamer too...
+
+<a href="https://steamcommunity.com/id/SunTzuKillOrDie/">
+  <img src="https://img.shields.io/badge/Steam-%23000000.svg?&style=for-the-badge&logo=steam&logoColor=white" />
+</a>
